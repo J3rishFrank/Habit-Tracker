@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habit Tracker | Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="assets\Logo.svg" class="svg-logo">
+      Habit Tracker
+    </div>
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="hamburger">&#9776;</label>
+    <ul class="nav-links">
+      <li><a class="active" href="index.html">Home</a></li>
+      <li><a href="habits.html">My Habits</a></li>
+      <li><a href="exercises.html">My Exercises</a></li>
+      <li><a href="sleep.html">Sleep Tracking</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+   <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Build Better Habits,<br>Achieve Your Goals</h1>
+
+        <section class="quote-section">
+          <div class="quote-header">
+            <h2>💬 Daily Advice</h2>
+            <button class="refresh-btn"
+            onclick="loadAdvice()"
+            aria-label="New advice"
+            title="Load New Quote...">🔄</button>
+          </div>
+          <div class="quote-card">
+            <p id="quoteText">Click the refresh icon for advice</p>
+          </div>
+        </section>
+
+        <a href="habits.html" class="btn">Get Started</a>
+      </div>
+      
+      <div class="hero-image">
+        <img src="assets\Homepage.png" class="home-img">
+      </div>
+    </section>
+   </main>
+
+  <footer class="site-footer">
+    Created by Habits & Co. | © 2026 | All Rights Reserved.<br>
+    <a target="_blank" href="https://docs.google.com/forms/d/e/1FAIpQLScPzGZotgmxav7ltocbcNf7QsQAHUyp90UfWVlkkm-NrWFimg/viewform?usp=publish-editor">Got Any Feedback? Click Me!</a>
+  </footer>
+<script src="app.js"></script>
+</body>
+</html>

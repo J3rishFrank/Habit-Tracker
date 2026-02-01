@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habit Tracker | Sleep</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="assets\Logo.svg" class="svg-logo" alt="Habit Tracker Logo">
+      <a href="index.html" class="logo-link">Habit Tracker</a>
+    </div>
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="hamburger">&#9776;</label>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="habits.html">My Habits</a></li>
+      <li><a href="exercises.html">My Exercises</a></li>
+      <li><a class="active" href="sleep.html">Sleep Tracking</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE -->
+  <section class="page">
+    <h1>Sleep Tracking</h1>
+    <button class="btn" onclick="openSleepModal()">+ Log Sleep</button>
+
+    <div class="table-wrapper">
+      <table class="table" id="sleepTable">
+        <tr>
+         <th>Date</th>
+          <th>Bedtime</th>
+         <th>Wake Up Time</th>
+         <th>Hours Slept</th>
+          <th>Actions</th>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- ADD/EDIT MODAL -->
+  <div id="sleepModal" class="modal">
+    <div class="modal-content">
+      <h2 id="sleepModalTitle">Log Sleep</h2>
+
+      <input id="sleepDateInput" type="date" max="">
+      <input id="sleepBedInput" type="time">
+      <input id="sleepWakeInput" type="time">
+
+      <div class="modal-actions">
+        <button class="btn" onclick="saveSleep()">Save</button>
+        <button class="btn-secondary" onclick="closeSleepModal()">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    Created by Habits & Co. | © 2026 | All Rights Reserved.<br>
+    <a target="_blank"href="https://docs.google.com/forms/d/e/1FAIpQLScPzGZotgmxav7ltocbcNf7QsQAHUyp90UfWVlkkm-NrWFimg/viewform?usp=publish-editor">Got Any Feedback? Click Me!</a>
+  </footer>
+
+</body>
+</html>
